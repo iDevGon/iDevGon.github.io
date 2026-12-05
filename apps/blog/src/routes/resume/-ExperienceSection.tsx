@@ -72,7 +72,8 @@ function ProjectCard({
 }
 
 function ExperienceCard({ experience }: { experience: Experience }) {
-  const hasFeatured = experience.projects.some((project) => project.featured);
+  const featured = experience.projects.filter((project) => project.featured);
+  const additional = experience.projects.filter((project) => !project.featured);
   return (
     <div
       id={`experience-${experience.company}`}
@@ -102,11 +103,20 @@ function ExperienceCard({ experience }: { experience: Experience }) {
       </Typo>
 
       <div className={projectsWrapperStyle}>
-        {experience.projects.map((project) => (
+        {featured.length > 0 && <Typo variant="body1">대표 프로젝트</Typo>}
+        {featured.map((project) => (
+          <ProjectCard key={project.title} project={project} print />
+        ))}
+        {featured.length > 0 && additional.length > 0 && (
+          <Typo variant="body1" className={printHiddenStyle}>
+            추가 제품 개발 경험
+          </Typo>
+        )}
+        {additional.map((project) => (
           <ProjectCard
             key={project.title}
             project={project}
-            print={!hasFeatured || !!project.featured}
+            print={featured.length === 0}
           />
         ))}
       </div>
