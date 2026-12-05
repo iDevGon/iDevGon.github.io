@@ -1,5 +1,6 @@
 import { Typo } from '@idevgon/design-system';
 import type { Introduction } from '../../interfaces/resume';
+import { Emphasis } from './-Emphasis';
 import {
   introSummaryStyle,
   introSummaryWrapperStyle,
@@ -19,7 +20,9 @@ export function IntroductionSection({
       <div className={introSummaryWrapperStyle}>
         {introduction.summary.map((paragraph) => (
           <Typo key={paragraph} variant="body1" asChild>
-            <p className={introSummaryStyle}>{paragraph}</p>
+            <p className={introSummaryStyle}>
+              <Emphasis text={paragraph} />
+            </p>
           </Typo>
         ))}
       </div>

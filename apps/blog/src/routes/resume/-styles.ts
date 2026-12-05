@@ -3,6 +3,16 @@ import { css } from 'styled-system/css';
 export const printPageStyle = css({
   maxWidth: { tablet: '76.8rem', desktop: '96rem' },
   paddingBlock: { base: '4.8rem 6.4rem', tablet: '6.4rem 8rem' },
+  wordBreak: 'keep-all',
+  overflowWrap: 'anywhere',
+  '& h1, & h2, & h4': { textWrap: 'balance' },
+  '& strong': {
+    display: 'inline-block',
+    maxWidth: '100%',
+    fontWeight: 'bold',
+    backgroundImage:
+      'linear-gradient(transparent 65%, color-mix(in srgb, var(--colors-primary) 24%, transparent) 65%)',
+  },
   '& h1': {
     fontSize: 'clamp(3.6rem, 6vw, 6rem)',
     letterSpacing: '-0.055em',
@@ -115,6 +125,8 @@ export const introSummaryWrapperStyle = css({
 });
 
 export const introSummaryStyle = css({
+  maxWidth: '68ch',
+  textWrap: 'pretty',
   lineHeight: '1.8',
 });
 
@@ -139,6 +151,9 @@ export const projectTitleStyle = css({
 });
 
 export const projectDescriptionStyle = css({
+  maxWidth: '74ch',
+  lineHeight: '1.75',
+  textWrap: 'pretty',
   marginTop: '0.8rem',
 });
 

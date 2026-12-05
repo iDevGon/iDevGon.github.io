@@ -93,7 +93,7 @@ export function prerenderPlugin(): Plugin {
         `${resume.profile.name} · 프론트엔드 개발자 이력서`,
       );
       const paragraphs = resume.introduction.summary.map(escapeHtml);
-      const summary = paragraphs.join(' ');
+      const summary = paragraphs.join(' ').replace(/\*\*/g, '');
       const resumeUrl = 'https://idevgon.github.io/resume/';
       const resumeHtml = template
         .replace(
@@ -115,7 +115,7 @@ export function prerenderPlugin(): Plugin {
         )
         .replace(
           '<div id="root"></div>',
-          () => `<noscript><main><h1>${escapeHtml(resume.profile.name)} | ${escapeHtml(resume.profile.headline)}</h1><p>${paragraphs.join('</p><p>')}</p></main></noscript>
+          () => `<noscript><main><h1>${escapeHtml(resume.profile.name)} | ${escapeHtml(resume.profile.headline)}</h1><p>${paragraphs.join('</p><p>').replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')}</p></main></noscript>
     <div id="root"></div>`,
         );
       const resumeDir = path.join(distDir, 'resume');

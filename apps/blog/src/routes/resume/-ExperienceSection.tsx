@@ -1,5 +1,6 @@
 import { Typo } from '@idevgon/design-system';
 import type { Experience } from '../../interfaces/resume';
+import { Emphasis } from './-Emphasis';
 import {
   achievementListStyle,
   descriptionStyle,
@@ -56,7 +57,9 @@ function ProjectCard({
         {formatPeriod(project.period)}
       </Typo>
       <Typo variant="body2" asChild>
-        <p className={projectDescriptionStyle}>{project.description}</p>
+        <p className={projectDescriptionStyle}>
+          <Emphasis text={project.description} />
+        </p>
       </Typo>
       {project.achievements && project.achievements.length > 0 && (
         <ul className={achievementListStyle}>
