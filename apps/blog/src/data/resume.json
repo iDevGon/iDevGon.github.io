@@ -35,9 +35,9 @@
           "featured": true
         },
         {
-          "title": "검색 결과 서버 렌더링 · Vue → Next.js 14",
+          "title": "검색 페이지 SSR 전환 · Vue → Next.js 14",
           "period": { "start": "2023.10", "end": "2024.02" },
-          "description": "검색 결과를 서버에서 렌더링해 첫 응답에 담았습니다. 검색하거나 페이지를 넘길 때 쓰는 데이터는 React Query로 캐싱했습니다. Lighthouse Performance는 **40점대에서 60~70점대**로, SEO는 80점대에서 100점으로 올랐습니다.",
+          "description": "SSR을 적용해 첫 응답에 검색 결과를 담았습니다. 검색하거나 페이지를 넘길 때 쓰는 데이터는 React Query로 캐싱했습니다. Lighthouse Performance는 **40점대에서 60~70점대**로, SEO는 80점대에서 100점으로 올랐습니다.",
           "featured": true
         },
         {
@@ -100,7 +100,7 @@
         {
           "title": "트루알엑스 쇼핑몰 신규 구축",
           "period": { "start": "2021.02", "end": "2021.11" },
-          "description": "Nuxt 2 기반 쇼핑몰의 프론트엔드 설계와 구현을 전담했습니다. 검색엔진이 페이지 내용을 읽을 수 있도록 서버 렌더링을 적용하고 운영 어드민도 개발했습니다."
+          "description": "Nuxt 2 기반 쇼핑몰의 프론트엔드 설계와 구현을 전담했습니다. 검색엔진이 페이지 내용을 읽을 수 있도록 SSR을 적용하고 운영 어드민도 개발했습니다."
         }
       ]
     }
