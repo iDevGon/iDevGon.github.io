@@ -123,16 +123,28 @@
   ],
   "others": [
     {
-      "title": "es-toolkit · 컬렉션 전체가 조건을 만족하는지 검사하는 every 구현",
-      "url": "https://github.com/toss/es-toolkit/pull/475"
+      "repository": "토스 · toss/es-toolkit",
+      "url": "https://github.com/toss/es-toolkit",
+      "contributions": [
+        {
+          "title": "컬렉션 전체가 조건을 만족하는지 검사하는 every 구현",
+          "url": "https://github.com/toss/es-toolkit/pull/475"
+        },
+        {
+          "title": "배열에서 지정한 값을 제외하는 without 구현",
+          "url": "https://github.com/toss/es-toolkit/pull/115"
+        }
+      ]
     },
     {
-      "title": "es-toolkit · 배열에서 지정한 값을 제외하는 without 구현",
-      "url": "https://github.com/toss/es-toolkit/pull/115"
-    },
-    {
-      "title": "Panda CSS · Next.js 초기 프로젝트 변경에 맞춰 설치 문서 수정",
-      "url": "https://github.com/chakra-ui/panda/pull/2883"
+      "repository": "Panda CSS · chakra-ui/panda",
+      "url": "https://github.com/chakra-ui/panda",
+      "contributions": [
+        {
+          "title": "Next.js 초기 프로젝트 변경에 맞춰 설치 문서 수정",
+          "url": "https://github.com/chakra-ui/panda/pull/2883"
+        }
+      ]
     }
   ]
 }

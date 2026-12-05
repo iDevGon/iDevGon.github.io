@@ -1,35 +1,49 @@
 import { Typo } from '@idevgon/design-system';
-import type { Other } from '../../interfaces/resume';
+import type { OpenSourceRepository } from '../../interfaces/resume';
 import {
+  achievementListStyle,
   linkStyle,
-  othersItemStyle,
   othersListStyle,
   sectionStyle,
 } from './-styles';
 
-export function OthersSection({ others }: { others: Other[] }) {
+export function OthersSection({ others }: { others: OpenSourceRepository[] }) {
   return (
     <section className={sectionStyle}>
       <Typo variant="h2" asChild>
         <h2>오픈소스 기여</h2>
       </Typo>
       <div className={othersListStyle}>
-        {others.map((item) => (
-          <div key={item.title} className={othersItemStyle}>
-            {item.url ? (
-              <Typo variant="body2">
+        {others.map(({ repository, url, contributions }) => (
+          <div key={url}>
+            <Typo variant="h3" asChild>
+              <h3>
                 <a
-                  href={item.url}
+                  href={url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={linkStyle}
                 >
-                  {item.title}
+                  {repository}
                 </a>
-              </Typo>
-            ) : (
-              <Typo variant="body2">{item.title}</Typo>
-            )}
+              </h3>
+            </Typo>
+            <ul className={achievementListStyle}>
+              {contributions.map((item) => (
+                <li key={item.url}>
+                  <Typo variant="body2">
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={linkStyle}
+                    >
+                      {item.title}
+                    </a>
+                  </Typo>
+                </li>
+              ))}
+            </ul>
           </div>
         ))}
       </div>

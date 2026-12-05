@@ -207,9 +207,3 @@ export const othersListStyle = css({
   flexDirection: 'column',
   gap: '1.2rem',
 });
-
-export const othersItemStyle = css({
-  display: 'flex',
-  alignItems: 'center',
-  gap: '0.8rem',
-});

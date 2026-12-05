@@ -55,9 +55,10 @@ export interface Certification {
   issuer: string;
 }
 
-export interface Other {
-  title: string;
-  url?: string;
+export interface OpenSourceRepository {
+  repository: string;
+  url: string;
+  contributions: { title: string; url: string }[];
 }
 
 export interface ResumeData {
@@ -67,5 +68,5 @@ export interface ResumeData {
   skills: string[];
   education: Education[];
   certifications: Certification[];
-  others: Other[];
+  others: OpenSourceRepository[];
 }
