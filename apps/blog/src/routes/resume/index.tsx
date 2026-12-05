@@ -14,7 +14,7 @@ import {
   ProfileSection,
   SkillsSection,
 } from './-components';
-import { dividerStyle, printPageStyle } from './-styles';
+import { dividerStyle, printPageStyle, timelineWrapperStyle } from './-styles';
 import { experiencesToTimelineItems } from './-utils';
 
 export const Route = createFileRoute('/resume/')({
@@ -48,15 +48,17 @@ function RouteComponent() {
       <hr className={dividerStyle} />
 
       <ExperienceSection experiences={data.experiences}>
-        <TimelineChart
-          items={timelineItems}
-          colors={timelineColors}
-          onBarClick={handleBarClick}
-        >
-          <TimelineChart.Title>경력 타임라인</TimelineChart.Title>
-          <TimelineChart.Chart />
-          <TimelineChart.Legend />
-        </TimelineChart>
+        <div className={timelineWrapperStyle}>
+          <TimelineChart
+            items={timelineItems}
+            colors={timelineColors}
+            onBarClick={handleBarClick}
+          >
+            <TimelineChart.Title>경력 타임라인</TimelineChart.Title>
+            <TimelineChart.Chart />
+            <TimelineChart.Legend />
+          </TimelineChart>
+        </div>
       </ExperienceSection>
       <hr className={dividerStyle} />
 

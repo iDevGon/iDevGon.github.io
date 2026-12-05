@@ -7,6 +7,7 @@ import {
   experienceCardWrapperStyle,
   linkStyle,
   periodStyle,
+  printHiddenStyle,
   projectCardStyle,
   projectDescriptionStyle,
   projectsWrapperStyle,
@@ -35,9 +36,19 @@ function renderTextWithLinks(text: string) {
   });
 }
 
-function ProjectCard({ project }: { project: Experience['projects'][number] }) {
+function ProjectCard({
+  project,
+  print,
+}: {
+  project: Experience['projects'][number];
+  print: boolean;
+}) {
   return (
-    <div className={projectCardStyle}>
+    <div
+      className={
+        print ? projectCardStyle : `${projectCardStyle} ${printHiddenStyle}`
+      }
+    >
       <Typo variant="body1" asChild>
         <h4 className={projectTitleStyle}>{project.title}</h4>
       </Typo>
@@ -61,6 +72,7 @@ function ProjectCard({ project }: { project: Experience['projects'][number] }) {
 }
 
 function ExperienceCard({ experience }: { experience: Experience }) {
+  const hasFeatured = experience.projects.some((project) => project.featured);
   return (
     <div
       id={`experience-${experience.company}`}
@@ -91,7 +103,11 @@ function ExperienceCard({ experience }: { experience: Experience }) {
 
       <div className={projectsWrapperStyle}>
         {experience.projects.map((project) => (
-          <ProjectCard key={project.title} project={project} />
+          <ProjectCard
+            key={project.title}
+            project={project}
+            print={!hasFeatured || !!project.featured}
+          />
         ))}
       </div>
     </div>

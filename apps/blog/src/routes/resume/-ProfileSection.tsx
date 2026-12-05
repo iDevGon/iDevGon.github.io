@@ -13,7 +13,9 @@ export function ProfileSection({ profile }: { profile: Profile }) {
   return (
     <section className={sectionStyle}>
       <Typo variant="h1" asChild>
-        <h1>{profile.name}</h1>
+        <h1>
+          {profile.name} | {profile.headline}
+        </h1>
       </Typo>
       <div className={profileSectionStyle}>
         <Typo variant="body2" className={profileItemStyle}>

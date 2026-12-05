@@ -80,6 +80,16 @@ export const experienceCardStyle = css({
   },
 });
 
+export const timelineWrapperStyle = css({
+  _print: {
+    zoom: 0.85,
+    printColorAdjust: 'exact',
+    breakInside: 'avoid',
+  },
+});
+
+export const printHiddenStyle = css({ _print: { display: 'none' } });
+
 export const projectCardStyle = css({
   paddingBlock: { base: '1.2rem', tablet: '1.6rem' },
   borderTop: '1px solid var(--colors-border)',

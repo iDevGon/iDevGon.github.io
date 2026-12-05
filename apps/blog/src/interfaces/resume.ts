@@ -4,6 +4,7 @@ export interface GithubLink {
 }
 
 export interface Profile {
+  headline: string;
   name: string;
   email: string;
   phone: string;
@@ -22,6 +23,7 @@ export interface Introduction {
 }
 
 export interface Project {
+  featured?: boolean;
   title: string;
   period: {
     start: string;

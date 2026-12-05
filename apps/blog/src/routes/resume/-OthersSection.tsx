@@ -11,7 +11,7 @@ export function OthersSection({ others }: { others: Other[] }) {
   return (
     <section className={sectionStyle}>
       <Typo variant="h2" asChild>
-        <h2>기타</h2>
+        <h2>오픈소스 기여</h2>
       </Typo>
       <div className={othersListStyle}>
         {others.map((item) => (
