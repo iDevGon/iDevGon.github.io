@@ -11,15 +11,9 @@ export interface Profile {
   github: GithubLink[];
 }
 
-export interface IntroductionHighlight {
-  title: string;
-  description: string;
-}
-
 export interface Introduction {
   title: string;
   summary: string[];
-  highlights: IntroductionHighlight[];
 }
 
 export interface Project {

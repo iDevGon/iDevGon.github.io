@@ -60,19 +60,6 @@ export const githubListStyle = css({
   flexWrap: 'wrap',
 });
 
-export const highlightCardStyle = css({
-  padding: { base: '1.2rem', tablet: '1.6rem' },
-  borderRadius: '0.8rem',
-  backgroundColor: 'surfaceHover',
-  marginBottom: '1.2rem',
-  _print: {
-    padding: '2.5mm 3mm',
-    marginBottom: '2mm',
-    backgroundColor: 'surfaceHover',
-    breakInside: 'avoid',
-  },
-});
-
 export const experienceCardStyle = css({
   marginBottom: { base: '2rem', tablet: '3rem' },
   _print: {
@@ -129,15 +116,6 @@ export const introSummaryWrapperStyle = css({
 
 export const introSummaryStyle = css({
   lineHeight: '1.8',
-});
-
-export const highlightsWrapperStyle = css({
-  marginTop: '1.2rem',
-  _print: { marginTop: '3mm' },
-});
-
-export const highlightDescriptionStyle = css({
-  marginTop: '0.8rem',
 });
 
 export const experienceCardWrapperStyle = css({
