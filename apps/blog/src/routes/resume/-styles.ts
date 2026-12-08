@@ -40,6 +40,21 @@ export const sectionStyle = css({
   },
 });
 
+export const profileHeadingStyle = css({
+  display: 'flex',
+  flexDirection: 'column',
+  gap: '0.4rem',
+  _print: { gap: 0, marginBottom: '2mm' },
+});
+
+export const profileHeadlineStyle = css({
+  color: 'textSecondary',
+  fontSize: { base: '1.8rem', tablet: '2.4rem' },
+  fontWeight: 'medium',
+  lineHeight: '1.4',
+  letterSpacing: '-0.02em',
+});
+
 export const profileSectionStyle = css({
   display: 'flex',
   flexDirection: 'column',
@@ -162,7 +177,17 @@ export const skillsWrapperStyle = css({
   display: 'flex',
   flexWrap: 'wrap',
   gap: '0.8rem',
-  _print: { breakInside: 'avoid', marginTop: 0 },
+  _print: {
+    breakInside: 'avoid',
+    marginTop: 0,
+    alignItems: 'center',
+    gap: '1mm 1.5mm',
+    '& > span': {
+      padding: '0.5mm 1.5mm',
+      fontSize: '9pt',
+      lineHeight: 1.2,
+    },
+  },
 });
 
 export const educationCardStyle = css({

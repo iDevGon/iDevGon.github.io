@@ -4,6 +4,8 @@ import type { Profile } from '../../interfaces/resume';
 import {
   githubListStyle,
   linkStyle,
+  profileHeadingStyle,
+  profileHeadlineStyle,
   profileItemStyle,
   profileSectionStyle,
   sectionStyle,
@@ -12,11 +14,12 @@ import {
 export function ProfileSection({ profile }: { profile: Profile }) {
   return (
     <section className={sectionStyle}>
-      <Typo variant="h1" asChild>
-        <h1>
-          {profile.name} | {profile.headline}
-        </h1>
-      </Typo>
+      <header className={profileHeadingStyle}>
+        <Typo variant="h1" asChild>
+          <h1>{profile.name}</h1>
+        </Typo>
+        <p className={profileHeadlineStyle}>{profile.headline}</p>
+      </header>
       <div className={profileSectionStyle}>
         <Typo variant="body2" className={profileItemStyle}>
           <EmailIcon width={16} height={16} aria-hidden="true" />
