@@ -65,7 +65,7 @@ export interface ResumeData {
   profile: Profile;
   introduction: Introduction;
   experiences: Experience[];
-  skills: string[];
+  skills: Record<string, string[]>;
   education: Education[];
   certifications: Certification[];
   others: OpenSourceRepository[];

@@ -105,7 +105,31 @@
       ]
     }
   ],
-  "skills": ["TypeScript", "React", "Next.js", "React Query", "Vue.js", "Nuxt.js"],
+  "skills": {
+    "프론트엔드": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Vue.js",
+      "Nuxt.js",
+      "TanStack Query"
+    ],
+    "빌드 · 인프라": [
+      "Vite",
+      "AWS (CloudFront, Lambda@Edge)",
+      "GitHub Actions"
+    ],
+    "제품 실험 · 모니터링": [
+      "Amplitude Experiment",
+      "Amplitude Analytics",
+      "Datadog"
+    ],
+    "AI 도구": [
+      "Claude API",
+      "Claude Code",
+      "n8n"
+    ]
+  },
   "education": [
     {
       "school": "협성대학교",
