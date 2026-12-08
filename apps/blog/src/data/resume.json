@@ -52,7 +52,7 @@
           "featured": true
         },
         {
-          "title": "모바일 상품 이미지 요청 시점 리사이징",
+          "title": "모바일 상품 이미지 온디맨드 리사이징",
           "period": { "start": "2023.05", "end": "2023.07" },
           "description": "모바일에서도 원본 이미지를 내려받던 문제를 해결하기 위해 CloudFront와 Lambda@Edge로 이미지 변환을 구현했습니다. URL에 지정한 해상도와 품질에 맞춰 Sharp로 이미지를 리사이징하고 WebP로 인코딩했습니다.",
           "featured": true
