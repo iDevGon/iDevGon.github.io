@@ -27,7 +27,7 @@ function RouteComponent() {
   useSeo({
     title: '포트폴리오',
     description:
-      'Chessi, 동물식당과 함께 현장 파티 게임, 웹 추리 게임 등 DevGon이 만든 프로젝트를 소개합니다.',
+      '프리즈마이트, Chessi, 동물식당 등 DevGon이 만든 게임과 웹 프로젝트를 소개합니다.',
     path: '/portfolio',
   });
 

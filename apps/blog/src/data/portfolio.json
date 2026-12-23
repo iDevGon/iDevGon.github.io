@@ -1,6 +1,47 @@
 {
   "projects": [
     {
+      "id": "prismight",
+      "title": "프리즈마이트",
+      "subtitle": "여덟 원소를 조합하는 타워 디펜스",
+      "description": "길목에 원소 타워를 세워 100라운드 동안 밀려오는 적을 막습니다. 혼자 도전하거나 최대 8명이 온라인에서 생명을 나눠 쓰며 협동할 수 있습니다. 경쟁전에서는 마지막까지 살아남은 사람이 이깁니다.",
+      "period": {
+        "start": "2026.12",
+        "end": null
+      },
+      "status": "운영 중",
+      "images": [
+        {
+          "src": "/images/portfolio/prismight-battle.webp",
+          "alt": "정령의 숲에서 두 원소 타워가 길을 따라 내려오는 그늘늑대를 공격하는 모습"
+        },
+        {
+          "src": "/images/portfolio/prismight-maps.webp",
+          "alt": "정령의 숲과 메아리 계곡의 경로와 규칙을 비교하는 전장 선택 화면"
+        }
+      ],
+      "links": [
+        {
+          "label": "서비스 열기",
+          "url": "https://prismight.com/"
+        }
+      ],
+      "techStack": [
+        "TypeScript",
+        "WebGL 2",
+        "Hono",
+        "Cloudflare Workers",
+        "Durable Objects",
+        "D1"
+      ],
+      "highlights": [
+        "서로 다른 원소를 최대 다섯 개까지 합쳐 210종의 조합 타워를 만들 수 있습니다. 주변 타워를 강화하는 지원 타워도 있습니다.",
+        "브라우저와 서버가 같은 TypeScript 코드로 전투 규칙을 처리합니다. 전장과 공격 효과는 WebGL 2로 그렸습니다.",
+        "온라인 방마다 Durable Object 하나가 참가자의 WebSocket 연결을 관리하고 협동전과 경쟁전의 결과를 판정합니다."
+      ],
+      "role": "게임 규칙 설계 · 웹과 서버 개발"
+    },
+    {
       "id": "chessi",
       "title": "Chessi",
       "subtitle": "숨긴 별을 찾는 체스 수색전",
